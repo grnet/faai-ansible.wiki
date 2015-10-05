@@ -23,7 +23,7 @@ The following additional steps are required for finalising the installation from
     * `log`
 
 ## Configure Apache HTTP server
-Examples below assume that simpleSAMLphp is installed in `/opt/share/simplesamlphp`.
+Examples below assume that simpleSAMLphp has been installed in `/opt/share/simplesamlphp`.
 
 The only subdirectory of simpleSAMLphp that needs to be accessible from the web is `www`. There are several ways of making simpleSAMLphp accessible depending on the Apache web server configuration. For example, the following lines can be added to the virtual hosts where you want to run simpleSAMLphp. 
 
