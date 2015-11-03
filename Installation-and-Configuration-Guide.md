@@ -1,4 +1,4 @@
-# simpleSAMLphp installation & configuration
+# Installation & configuration
 
 
 ## Download and install simpleSAMLphp
@@ -22,6 +22,46 @@ The following additional steps are required for finalising the installation from
     * `cert`
     * `log`
 
+### Basic simpleSAMLphp configuration: `config.php`
+
+##### Set an administrator password
+
+This is needed to access some of the pages in your simpleSAMLphp installation web interface.
+
+    'auth.adminpassword'        => 'SUPER_SECRET',
+
+Alternatively, hashed passwords can be used here (recommended):
+
+```
+/opt/share/simplesamlphp# ./bin/pwgen.php 
+Enter password: SUPER_SECRET
+The following hashing algorithms are available:
+md2          md4          md5          sha1         sha224       sha256       
+sha384       sha512       ripemd128    ripemd160    ripemd256    ripemd320    
+whirlpool    tiger128,3   tiger160,3   tiger192,3   tiger128,4   tiger160,4   
+tiger192,4   snefru       snefru256    gost         gost-crypto  adler32      
+crc32        crc32b       fnv132       fnv1a32      fnv164       fnv1a64      
+joaat        haval128,3   haval160,3   haval192,3   haval224,3   haval256,3   
+haval128,4   haval160,4   haval192,4   haval224,4   haval256,4   haval128,5   
+haval160,5   haval192,5   haval224,5   haval256,5   
+
+Which one do you want? [sha256] 
+Do you want to use a salt? (yes/no) [yes] 
+
+  {SSHA256}y1mj3xsZ4/+LoQyPNVJzXUFfBcLHfwcHx1xxltxeQ1C5MeyEX/RxWA==
+
+'auth.adminpassword'        => '{SSHA256}y1mj3xsZ4/+LoQyPNVJzXUFfB3LHfwcHx1xxltxeQ1C5MeyEX/RxWA==',
+```
+
+##### Set a secret salt
+
+This should be a random string. Some parts of the simpleSAMLphp needs this salt to generate cryptographically secure hashes. SimpleSAMLphp will give an error if the salt is not changed from the default value. The command below can generate a random string:
+
+    tr -c -d '0123456789abcdefghijklmnopqrstuvwxyz' </dev/urandom | dd bs=32 count=1 2>/dev/null;echo
+
+Here is an example of the config option:
+
+    'secretsalt' => 'RANDOM_STRING',
 ## Configure Apache HTTP server
 Examples below assume that simpleSAMLphp has been installed in `/opt/share/simplesamlphp`.
 
