@@ -70,6 +70,10 @@ This information will be available in the generated metadata. The e-mail address
     'technicalcontact_name'     => 'Bob the Builder',
     'technicalcontact_email'    => 'bob.builder@example.com',
 
+##### Set the timezone
+
+    'timezone' => 'Europe/Athens',
+
 
 ## Configure Apache HTTP server
 Examples below assume that simpleSAMLphp has been installed in `/opt/share/simplesamlphp`.
