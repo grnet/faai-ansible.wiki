@@ -62,6 +62,15 @@ This should be a random string. Some parts of the simpleSAMLphp needs this salt 
 Here is an example of the config option:
 
     'secretsalt' => 'RANDOM_STRING',
+
+##### Set technical contact information. 
+
+This information will be available in the generated metadata. The e-mail address will also be used for receiving error reports sent automatically by simpleSAMLphp. Here is an example:
+
+    'technicalcontact_name'     => 'Bob the Builder',
+    'technicalcontact_email'    => 'bob.builder@example.com',
+
+
 ## Configure Apache HTTP server
 Examples below assume that simpleSAMLphp has been installed in `/opt/share/simplesamlphp`.
 
