@@ -63,7 +63,7 @@ Here is an example of the config option:
 
     'secretsalt' => 'RANDOM_STRING',
 
-##### Set technical contact information. 
+##### Set technical contact information
 
 This information will be available in the generated metadata. The e-mail address will also be used for receiving error reports sent automatically by simpleSAMLphp. Here is an example:
 
