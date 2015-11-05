@@ -95,3 +95,8 @@ Note the Alias directive, which gives control to simpleSAMLphp for all URLs matc
         [...]
         'baseurlpath'                   => 'ssp/',
     
+### Check simpleSAMLphp installation page
+After installing simpleSAMLphp following the steps above, you can access the homepage of your installation at the following location, which contains some information and a few links to the test services:
+
+https://www.example.org/ssp/
+
