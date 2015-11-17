@@ -74,6 +74,8 @@ This information will be available in the generated metadata. The e-mail address
 
     'timezone' => 'Europe/Athens',
 
+or, set it to `null` to let simpleSAMLphp figure it out based on the server configuration
+
 
 ## Configure Apache HTTP server
 Examples below assume that simpleSAMLphp has been installed in `/opt/share/simplesamlphp`.
